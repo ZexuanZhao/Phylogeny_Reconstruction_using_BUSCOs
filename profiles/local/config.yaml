@@ -1,0 +1,6 @@
+cores: 14
+keep-going: true
+rerun-incomplete: true
+printshellcmds: false
+show-failed-logs: true
+latency-wait: 30

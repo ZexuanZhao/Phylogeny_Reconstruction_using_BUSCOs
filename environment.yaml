@@ -1,0 +1,13 @@
+name: busco-phylogeny
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python>=3.11,<3.14
+  - snakemake-minimal>=9,<10
+  - mafft=7.526
+  - gblocks
+  - iqtree=3.1.4
+  - aster=1.25
+  - pytest
