@@ -1,0 +1,16 @@
+id	calibrated_node	use	min_ma	n_clade_tips	status	node	node_tips	local_pp	children	redundant_with
+C03	crown Aculeata	crown	130	10	ok	134	10	1	Apis+Bombus+Megachile+Ampulex+Myrmica+Linepithema+Ooceraea+Tiphia+Vespula | Chrysis	C05
+C04	Gasteruption + Aculeata	stem	130	1	ok	143	11	NA	Apis+Bombus+Megachile+Ampulex+Myrmica+Linepithema+Ooceraea+Tiphia+Vespula+Chrysis | Gasteruption	C03,C05
+C05	Formicidae + Apoidea	crown	142.85	7	ok	136	7	1	Apis+Bombus+Megachile+Ampulex | Myrmica+Linepithema+Ooceraea	
+C06	crown Apoidea (Ampulex + bees)	crown	99	4	ok	137	4	1	Apis+Bombus+Megachile | Ampulex	
+C07	Apis + Bombus	crown	26	2	ok	139	2	1	Apis | Bombus	
+C08	Tiphia + Vespula	stem	112.6	1	ok	142	2	1	Tiphia | Vespula	
+C09	Chalcidoidea + Platygaster	stem	130	57	ok	75	58	1	Encarsia+Eretmocerus+Aphelinus+Aenasius+Trichogramma+Quadrastichus+Baryscapus+Pegoscapus+Eupristina+Platyscapa+Wiebesia+Valisia+Dolichoris+Pleistodontes+Ceratosolen+Kradibia+Tetrapus+Megastigmus+Nasonia+Trichomalopsis+Pteromalus+Muscidifurax+Cecidostiba+Philotrypesis+Apocrypta+Gastracanthus+Sycophaga+Idarnes+Theocolax+Hemadas+Ormyrus+Sycobia+Sycophila+Chalcis+Torymus | Platygaster	
+C10	Cynipoidea (Dryocosmus + Leptopilina)	crown	88.8	3	ok	132	3	1	Leptopilina | Dryocosmus	
+C11	Encyrtidae stem	stem	43	1	ok	78	7	1	Encarsia+Eretmocerus+Aphelinus | Aenasius	
+C12	Ormyridae stem	stem	33.9	1	ok	129	2	1	Hemadas | Ormyrus	
+C13	Tetrastichinae stem	stem	33.9	2	ok	84	6	0.998871	Trichogramma | Quadrastichus+Baryscapus	
+C14	Chalcididae stem	stem	53	1	ok	131	2	1	Sycophila | Chalcis	
+C15	crown Agaonidae	crown	33.7	20	ok	93	20	1	Pegoscapus+Eupristina+Platyscapa+Wiebesia+Valisia+Dolichoris+Pleistodontes+Ceratosolen+Kradibia | Tetrapus	
+C16	Pegoscapus stem	stem	15	6	ok	98	9	1	Pegoscapus | Eupristina	
+R01	root (Proctotrupomorpha vs Gasteruption + Aculeata)	crown	142.85	72	ok	73	72	NA	Encarsia+Eretmocerus+Aphelinus+Aenasius+Trichogramma+Quadrastichus+Baryscapus+Pegoscapus+Eupristina+Platyscapa+Wiebesia+Valisia+Dolichoris+Pleistodontes+Ceratosolen+Kradibia+Tetrapus+Megastigmus+Nasonia+Trichomalopsis+Pteromalus+Muscidifurax+Cecidostiba+Philotrypesis+Apocrypta+Gastracanthus+Sycophaga+Idarnes+Theocolax+Hemadas+Ormyrus+Sycobia+Sycophila+Chalcis+Torymus+Platygaster+Leptopilina+Dryocosmus | Apis+Bombus+Megachile+Ampulex+Myrmica+Linepithema+Ooceraea+Tiphia+Vespula+Chrysis+Gasteruption	C05
