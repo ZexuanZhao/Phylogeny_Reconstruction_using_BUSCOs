@@ -44,3 +44,7 @@ bash tests/run_test.sh
 - `results/species_tree/gene_trees.nwk`: gene trees given to ASTRAL.
 - `results/gene_summary.tsv`: alignment, trimming, filtering and gene-tree statistics per gene.
 - `results/gene_presence.tsv`: number of samples with each BUSCO.
+
+## Dating
+
+The MCMCTree dating of this tree moved on 2026-12-04 to `Results/0.Genome_assembly/Dated_phylogeny/BUSCO_tree/` in the Figwasp_PCH_paper repo (see `dating.MOVED.md`).
